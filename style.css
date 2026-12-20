@@ -160,3 +160,15 @@ h3{font-size:1.15rem;margin-bottom:8px}
   .section{padding:40px 0}
   .hero{padding:46px 0 40px}
 }
+
+/* Area clienti: moduli di accesso e registrazione */
+.auth-griglia{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin:1rem 0}
+.auth-box{border:1px solid var(--border);border-radius:var(--radius);padding:1.2rem;background:var(--bg-alt);text-align:left}
+.auth-box h2{text-align:left;font-size:1.3rem}
+.auth-box label{display:block;font-weight:600;margin-bottom:.8rem}
+.auth-box input{display:block;width:100%;margin-top:.3rem;padding:.55rem;border:1px solid var(--muted);border-radius:8px;font:inherit;font-weight:400;background:#fff}
+.auth-box .btn{border:none;cursor:pointer;font:inherit;margin:.2rem .4rem .2rem 0}
+.auth-msg{border-radius:8px;padding:.8rem 1rem;margin:1rem 0}
+.auth-msg.ok{background:#e6f4ea;color:#1e6b34;border:1px solid #1e6b34}
+.auth-msg.errore{background:#fdecea;color:#a1271b;border:1px solid #a1271b}
+.nota{font-size:.9rem;color:var(--muted)}
