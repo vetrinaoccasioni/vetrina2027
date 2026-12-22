@@ -3,6 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1f4e79">
 <title>Area clienti — Accedi o registrati | Siti Web &amp; Social Media Manager</title>
 <meta name="description" content="Registrati gratis o accedi all'area clienti di Siti Web & Social Media Manager di Gianluca Bisesi: lo stesso account della Vetrina Occasioni Termini Imerese.">
 <link rel="stylesheet" href="style.css">
@@ -81,6 +86,7 @@
 </footer>
 
 <script type="module" src="auth.js"></script>
+
 <!-- RETE VETRINA -->
 <div style="background:#111111;color:#eeeeee;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
 <strong>La nostra rete</strong><br>
@@ -89,7 +95,15 @@
 <a href="https://vetrinaterminiimerese.fun/" style="color:#ffb400">Vetrina Termini Imerese</a> &middot;
 <a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb400">Gianluca Bisesi Social Media Manager</a> &middot;
 <a href="https://sitoa99.it/" style="color:#ffb400">Sito a 99€</a> &middot;
-  <a href="https://www.vetrina2027.it/" style="color:#ffb400">Siti Web &amp; Social Media Manager</a>
+<a href="https://www.vetrina2027.it/" style="color:#ffb400">Siti Web &amp; Social Media Manager</a>
 </div>
+<script data-goatcounter="https://vetrina2027.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").catch(function () {});
+  });
+}
+</script>
 </body>
 </html>
