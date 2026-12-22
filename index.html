@@ -3,96 +3,111 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Siti Web &amp; Social Media Manager | Sito vetrina 99€ e gestione social - Gianluca Bisesi</title>
-<meta name="description" content="Gianluca Bisesi, Siti Web & Social Media Manager: sito vetrina a 99€ una tantum con 3 email personalizzate, gestione social a 99€/mese, pacchetto completo a 150€/mese. Prezzi IVA inclusa. Termini Imerese e tutta Italia online.">
+<title>Vetrina2027 | Sito vetrina 99€, gestione social e guide digitali — Gianluca Bisesi</title>
+<meta name="description" content="Vetrina2027 di Gianluca Bisesi: sito vetrina a 99€ una tantum con 3 email personalizzate, gestione social a 99€/mese, pacchetto completo a 150€/mese, IVA inclusa. Guide e soluzioni digitali gratuite. Termini Imerese e tutta Italia online.">
 <link rel="stylesheet" href="style.css">
 <script src="firebase-config.js"></script>
-  <link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1f4e79">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Siti Web &amp; Social Media Manager | Sito vetrina 99€ e gestione social - Gianluca Bisesi">
-  <meta property="og:description" content="Gianluca Bisesi, Siti Web &amp; Social Media Manager: sito vetrina a 99€ una tantum con 3 email personalizzate, gestione social a 99€/mese, pacchetto completo a 150€/mese. Prezzi IVA inclusa. Termini Imerese e tutta Italia online.">
-  <meta property="og:url" content="https://www.vetrina2027.it/">
-  <meta property="og:image" content="https://www.vetrina2027.it/logo.webp">
-  <meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#3b2a6d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vetrina2027 | Sito vetrina 99€, gestione social e guide digitali — Gianluca Bisesi">
+<meta property="og:description" content="Vetrina2027 di Gianluca Bisesi: sito vetrina a 99€ una tantum con 3 email personalizzate, gestione social a 99€/mese, pacchetto completo a 150€/mese, IVA inclusa. Guide e soluzioni digitali gratuite. Termini Imerese e tutta Italia online.">
+<meta property="og:url" content="https://www.vetrina2027.it/">
+<meta property="og:image" content="https://www.vetrina2027.it/logo.webp">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 
 <header class="site-header">
-  <img src="logo.webp" alt="Logo Siti Web & Social Media Manager" style="display:block;margin:10px auto;max-width:200px;height:auto">
   <div class="container header-inner">
-    <div class="brand">
-      <span class="brand-name">Siti Web &amp; Social Media Manager</span>
-      <span class="brand-sub">di Gianluca Bisesi</span>
-    </div>
+    <a class="brand brand-link" href="index.html">
+      <span class="logo-text">Vetrina<span class="logo-year">2027</span></span>
+      <span class="brand-sub">Guide e soluzioni digitali — di Gianluca Bisesi</span>
+    </a>
     <nav class="main-nav">
-      <a href="#servizi">Servizi</a>
-      <a href="#offerte">Offerte</a>
-      <a href="#come-lavoriamo">Come lavoriamo</a>
-      <a href="#contatti">Contatti</a>
+      <a href="index.html#servizi">Servizi</a>
+      <a href="index.html#offerte">Offerte</a>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-toggle">Le nostre chicche &#9662;</a>
+        <div class="dropdown-panel">
+          <a href="sito-vetrina.html">Sito vetrina</a>
+          <a href="gestione-social.html">Gestione pagine social</a>
+          <a href="e-commerce.html">Negozio online (e-commerce)</a>
+          <a href="app-vetrina.html">App Vetrina</a>
+          <a href="app-su-misura.html">App su Misura</a>
+        </div>
+      </div>
+      <a href="guide.html">Guide e soluzioni</a>
+      <a href="le-mie-app.html">Le mie app gratuite</a>
+      <a href="index.html#contatti">Contatti</a>
       <a href="account.html" id="auth-link">Accedi</a>
     </nav>
   </div>
 </header>
+
 <style>@media (display-mode: standalone){.installa-app{display:none!important}}</style>
-<!-- INSTALLA-APP -->
-<section class="installa-app" style="background:linear-gradient(135deg,#0a2547 0%,#1f4e79 55%,#0a2547 100%);color:#fff;text-align:center;padding:30px 16px;border-top:4px solid #f5a623;border-bottom:4px solid #f5a623">
-  <div style="display:inline-block;background:#f5a623;color:#0d2342;font-weight:800;letter-spacing:2px;border-radius:999px;padding:4px 16px;font-size:.85rem;margin-bottom:10px">APP UFFICIALE</div>
-  <h2 style="margin:0 0 8px;font-size:1.6rem;color:#ffc94d;text-shadow:0 2px 8px rgba(0,0,0,.45)">📱 Prova gratuitamente la nostra app</h2>
-  <p style="margin:0 auto 16px;max-width:560px">Installala sul tuo telefono: veloce, senza store, sempre a portata di tocco. <strong>La prossima potrebbe essere la tua</strong>: realizziamo app su misura per la tua attività.</p>
-  <button id="btn-installa-app" type="button" style="background:#f5a623;color:#14243e;border:0;border-radius:999px;padding:14px 30px;font-size:1.08rem;font-weight:800;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.35)">Installa l'app gratis</button>
+<section class="installa-app" style="background:linear-gradient(135deg,#2a1e4f 0%,#3b2a6d 55%,#2a1e4f 100%);color:#fff;text-align:center;padding:30px 16px;border-top:4px solid #c6d92e;border-bottom:4px solid #c6d92e">
+  <div style="display:inline-block;background:#c6d92e;color:#2a1e4f;font-weight:800;letter-spacing:2px;border-radius:999px;padding:4px 16px;font-size:.85rem;margin-bottom:10px">APP UFFICIALE</div>
+  <h2 style="margin:0 0 8px;font-size:1.6rem;color:#c6d92e;text-align:center">📱 Porta Vetrina2027 sul tuo telefono</h2>
+  <p style="margin:0 auto 16px;max-width:560px">Installa l'app del sito: si apre in un attimo, senza passare dagli store. <strong>La prossima potrebbe essere la tua</strong>: creo app su misura per le attività come la tua.</p>
+  <button id="btn-installa-app" type="button" style="background:#c6d92e;color:#2a1e4f;border:0;border-radius:999px;padding:14px 30px;font-size:1.08rem;font-weight:800;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.35)">Installa l'app gratis</button>
   <p id="installa-app-hint" style="display:none;margin:14px auto 0;max-width:520px;font-size:.95rem">Per installarla: tocca il menu del browser (⋮ in alto a destra) e scegli «Installa app» oppure «Aggiungi a schermata Home».</p>
 </section>
 <script src="installa-app.js"></script>
 
 <section class="hero">
   <div class="container">
-    <h1>La tua attività, sotto i riflettori</h1>
-    <p class="hero-lead">Sono Gianluca Bisesi, Promoter / Social Media Manager. Creo siti vetrina e gestisco pagine social per attività e professionisti: base a Termini Imerese, lavoro online in tutta Italia.</p>
-    <div class="hero-actions">
-      <a class="btn btn-primary" href="#offerte">Scopri le offerte</a>
-      <a class="btn btn-light" href="#contatti">Contattami</a>
-    </div>
+    <h1>La tua attività online, <span class="evidenza">senza pensieri</span></h1>
+    <p class="hero-lead">Sono Gianluca Bisesi e questo è Vetrina2027, il mio spazio dedicato al digitale alla portata di tutti: realizzo siti vetrina, seguo le pagine social delle attività e pubblico guide gratuite scritte in modo semplice, per chi vuole capire e crescere online. Base a Termini Imerese, clienti in tutta Italia.</p>
+    <div class="hero-actions"><a class="btn btn-primary" href="#offerte">Guarda le offerte</a> <a class="btn btn-light" href="guide.html">Leggi le guide gratuite</a></div>
   </div>
 </section>
 
 <section class="highlights">
   <div class="container highlights-grid">
     <div class="highlight-card">
-      <h3>Sito vetrina one-page</h3>
-      <p>La tua attività online, chiara, professionale e facile da contattare.</p>
+      <h3>Prezzi detti prima</h3>
+      <p>Nessun preventivo a sorpresa: le tariffe sono scritte qui sul sito, IVA inclusa, uguali per tutti.</p>
     </div>
     <div class="highlight-card">
-      <h3>Gestione Facebook e Instagram</h3>
-      <p>Post e contenuti per farti conoscere e crescere.</p>
+      <h3>Una persona sola, vera</h3>
+      <p>Parli sempre con me, dall'idea alla pubblicazione e oltre. Niente call center, niente passaggi di mano.</p>
     </div>
     <div class="highlight-card">
-      <h3>Contenuti e popolarità sui social</h3>
-      <p>Idee e post per far crescere la tua presenza online.</p>
+      <h3>Guide gratis per tutti</h3>
+      <p>Ogni giorno risposte pratiche ai problemi digitali di negozi e professionisti, nella sezione Guide e soluzioni.</p>
     </div>
   </div>
 </section>
 
 <section id="servizi" class="section">
   <div class="container">
-    <h2>I servizi</h2>
+    <h2>Cosa posso fare per te</h2>
+    <p class="section-lead">Tre strade, un unico obiettivo: farti trovare dai clienti giusti e farti contattare senza fatica.</p>
     <div class="services-grid">
       <article class="service-card">
-        <h3>Siti vetrina</h3>
-        <p>Un sito vetrina one-page è una sola pagina completa con chi sei, i servizi, i vantaggi, i contatti e i pulsanti per farti raggiungere subito. Veloce da aprire da telefono, pensato per farti trovare su Google e trasformare le visite in richieste e messaggi.</p>
-        <p>Se alla tua attività serve più spazio, valutiamo insieme anche siti multipagina, landing page per una promozione specifica o un blog per rispondere alle domande dei clienti e migliorare la visibilità su Google nel tempo.</p>
+        <span class="chip">Siti web</span>
+        <h3>Sito vetrina</h3>
+        <p>Una presenza online curata e veloce: chi sei, cosa offri, dove ti trovi e i pulsanti per chiamarti o scriverti in un tocco. Pensato per i telefoni, perché è da lì che i clienti cercano.</p>
+        <p>Se ti serve di più, cresciamo insieme: pagine extra, una sezione notizie o una landing per una promozione del momento.</p>
+        <p><a class="card-link" href="sito-vetrina.html">Scopri il sito vetrina &rarr;</a></p>
       </article>
       <article class="service-card">
-        <h3>Gestione social</h3>
-        <p>Un social media manager crea e gestisce le tue pagine Facebook e Instagram, prepara contenuti e grafiche, pubblica con regolarità, segue la community e fa crescere visibilità e popolarità della tua attività.</p>
-        <p>Nel dettaglio: analisi dell'attività e del pubblico, strategia e calendario editoriale, testi e grafiche su misura, pubblicazioni programmate, crescita dei follower e report chiari su cosa funziona. Le campagne sponsorizzate si attivano solo con un budget approvato da te: nessun costo a sorpresa.</p>
+        <span class="chip">Social</span>
+        <h3>Gestione pagine social</h3>
+        <p>Facebook e Instagram seguiti con regolarità: contenuti pensati per la tua attività, grafiche in linea con la tua immagine, pubblicazioni programmate e risposte curate.</p>
+        <p>Tu pensi al lavoro in negozio o in cantiere; alla vetrina social penso io, con report chiari su come sta andando.</p>
+        <p><a class="card-link" href="gestione-social.html">Scopri la gestione social &rarr;</a></p>
       </article>
       <article class="service-card">
-        <h3>Email marketing</h3>
-        <p>Newsletter e invii email per tenere aggiornati i tuoi clienti su offerte, novità e appuntamenti, con la gestione degli iscritti curata per te. Un canale diretto, tuo, che non dipende dagli algoritmi dei social.</p>
+        <span class="chip">Vendite online</span>
+        <h3>Negozio online e app</h3>
+        <p>Quando la vetrina non basta più: un e-commerce per vendere anche fuori città, oppure un'app installabile sul telefono dei tuoi clienti con la tua icona e i tuoi contenuti.</p>
+        <p>Soluzioni proporzionate alle piccole attività, senza costi da grande azienda.</p>
+        <p><a class="card-link" href="e-commerce.html">Scopri l'e-commerce &rarr;</a> · <a class="card-link" href="app-su-misura.html">Le app &rarr;</a></p>
       </article>
     </div>
   </div>
@@ -100,82 +115,126 @@
 
 <section class="section section-alt">
   <div class="container">
-    <h2>Perché scegliermi</h2>
-    <p class="section-lead">Essere trovati online, un'immagine professionale, più clienti dalla tua zona e da oltre, tutto gestito da una sola persona. Lavoro con attività e professionisti in tutta Italia. Prezzi chiari, IVA inclusa e regolare fattura.</p>
+    <h2>Perché affidarti a Vetrina2027</h2>
+    <p class="section-lead">Chi ha un negozio, un laboratorio o uno studio non ha tempo da perdere con la tecnologia: ha bisogno di qualcuno che la renda semplice. Io faccio proprio questo: prezzi leggibili, parole chiare, risultati che si vedono — più clienti che ti trovano su Google, più messaggi che arrivano, più tempo libero per te. E con regolare fattura, sempre.</p>
   </div>
 </section>
 
-<section id="offerte" class="section">
+<section id="offerte" class="section section-bianca">
   <div class="container">
-    <h2>Le nostre offerte</h2>
+    <h2>Le offerte, in chiaro</h2>
     <div class="offers-grid">
       <article class="offer-card">
-        <p class="offer-price">99€</p>
-        <h3>Solo sito vetrina</h3>
-        <p>Una tantum, IVA inclusa e regolare fattura. Incluse 3 email personalizzate con il dominio della tua attività.</p>
+        <p class="offer-price">99&euro;</p>
+        <h3>Sito vetrina</h3>
+        <p>Pagamento unico, IVA inclusa. Nel pacchetto trovi anche <strong>3 email personalizzate</strong> con il dominio della tua attività.</p>
       </article>
       <article class="offer-card">
-        <p class="offer-price">99€<span class="offer-per">/mese</span></p>
-        <h3>Solo gestione social</h3>
-        <p>Facebook e Instagram gestiti per te, IVA inclusa e regolare fattura.</p>
+        <p class="offer-price">99&euro;<span class="offer-per">/mese</span></p>
+        <h3>Gestione social</h3>
+        <p>Pagine Facebook e Instagram curate mese dopo mese, IVA inclusa. Contenuti, pubblicazioni e crescita seguiti per te.</p>
       </article>
       <article class="offer-card offer-featured">
-        <p class="offer-price">150€<span class="offer-per">/mese</span></p>
-        <h3>Pacchetto completo</h3>
-        <p>Sito vetrina creato ad hoc + creazione e gestione delle pagine social, tutto collegato con gli stessi contatti e la stessa immagine. IVA inclusa e regolare fattura.</p>
+        <span class="offer-badge">Il più scelto</span>
+        <p class="offer-price">150&euro;<span class="offer-per">/mese</span></p>
+        <h3>Sito + social</h3>
+        <p>Il pacchetto completo: sito vetrina realizzato su misura e gestione delle pagine social, con la stessa immagine e gli stessi contatti ovunque. IVA inclusa.</p>
       </article>
     </div>
 
     <div class="promo-banner">
-      <h3>Offerta in evidenza: pacchetto email marketing</h3>
-      <p><strong>5.000 invii al mese + gestione newsletter a 30€/mese</strong> — offerta valida fino al 31/12/2026.</p>
-      <a class="btn btn-primary" href="#contatti">Chiedi informazioni</a>
+      <h3>In evidenza: email marketing per la tua attività</h3>
+      <p><strong>5.000 invii al mese e gestione della newsletter a 30&euro;/mese</strong> — offerta valida fino al 31/12/2026. Un canale diretto con i tuoi clienti, senza dipendere dagli algoritmi dei social.</p>
+      <a class="btn btn-viola" href="#contatti">Chiedi informazioni</a>
     </div>
   </div>
 </section>
 
-<section id="come-lavoriamo" class="section section-alt">
+<section class="apps-band">
   <div class="container">
-    <h2>Come lavoriamo in 4 passi</h2>
-    <p class="section-lead">Un percorso semplice, dal primo messaggio alla gestione continua.</p>
+    <h2>LE MIE <span class="evidenza">APP GRATUITE</span></h2>
+    <p class="section-lead">Due app nate dal mio lavoro quotidiano, messe a disposizione di tutti: si installano dal telefono in un attimo e non costano nulla.</p>
+    <div class="apps-grid">
+      <article class="app-card">
+        <h3>📄 App Fatture</h3>
+        <p>Fatture create dal telefono in pochi tocchi: imposte calcolate in base al Paese del cliente, più valute, rubrica clienti e stampa in PDF.</p>
+        <a class="btn-app" href="https://vetrinaoccasioni.site/app-fatture/" target="_blank" rel="noopener">APRI L'APP FATTURE</a>
+      </article>
+      <article class="app-card">
+        <h3>🚗 Diario Tratte</h3>
+        <p>Importi gli spostamenti del telefono e ottieni tratte, chilometri per mezzo, pause e orari di uscita e rientro: il report di fine giornata è pronto da stampare.</p>
+        <a class="btn-app" href="https://vetrinaoccasioni.site/diario/" target="_blank" rel="noopener">APRI IL DIARIO TRATTE</a>
+      </article>
+    </div>
+    <p class="apps-more"><a href="le-mie-app.html">Scopri di più sulle app &rarr;</a></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Come si lavora insieme, in 4 passi</h2>
+    <p class="section-lead">Un percorso lineare, dal primo messaggio alla gestione nel tempo.</p>
     <ol class="steps">
       <li>
         <span class="step-num">1</span>
-        <h3>Primo contatto e ascolto</h3>
-        <p>Ascolto le tue esigenze e gli obiettivi della tua attività.</p>
+        <h3>Ci sentiamo</h3>
+        <p>Mi racconti la tua attività e cosa ti aspetti dal digitale, con una chiacchierata o con il modulo qui sotto.</p>
       </li>
       <li>
         <span class="step-num">2</span>
-        <h3>Proposta e contenuti</h3>
-        <p>Ti presento una proposta chiara e raccogliamo testi e foto.</p>
+        <h3>Proposta chiara</h3>
+        <p>Ricevi una proposta con contenuti, tempi e prezzo scritto nero su bianco. Nessun costo nascosto.</p>
       </li>
       <li>
         <span class="step-num">3</span>
-        <h3>Realizzazione sito e pagine</h3>
-        <p>Creo il sito vetrina e sistemo le pagine social.</p>
+        <h3>Costruisco e ti mostro</h3>
+        <p>Preparo sito e pagine, te li faccio vedere in anteprima e sistemiamo insieme i dettagli.</p>
       </li>
       <li>
         <span class="step-num">4</span>
-        <h3>Pubblicazione e gestione continua</h3>
-        <p>Pubblichiamo tutto e aggiorniamo i contenuti nel tempo.</p>
+        <h3>Si parte, e si continua</h3>
+        <p>Pubblichiamo tutto e, se vuoi, seguo aggiornamenti e contenuti mese dopo mese.</p>
       </li>
     </ol>
   </div>
 </section>
 
-<section class="section newsletter">
+<section id="guide" class="section section-alt">
   <div class="container">
-    <h2>Restiamo in contatto</h2>
-    <p class="section-lead">Iscriviti alla newsletter per ricevere offerte e consigli pratici per far crescere la tua attività online.</p>
-    <a class="btn btn-primary" href="https://365f3c51.sibforms.com/serve/MUIFAMjYZccaJfY9HUFradinbznWCH5rOYkxUt-y44IFr7KiYQcFDySjoCnt6i5D4rQklOGxATWNgAcxhRFbbcgbz1Kc2KtRs3IWh8iu28U4oKfMd-Px6SZVbdl_9O9VNOa7_ZOZaUWQ7vrwHlDGeCesPRTbtdRddRYh8Vk1Ycz1iPy6BtXcHu8n2YgDiXGVdMGB_s-n2T8o6x65Fg==" target="_blank" rel="noopener">Iscriviti alla newsletter</a>
+    <h2>Dalle guide: risposte pratiche, gratis</h2>
+    <p class="section-lead">Nella sezione Guide e soluzioni trovi spiegazioni semplici ai problemi digitali di ogni giorno. Ecco tre letture per iniziare.</p>
+    <div class="guide-grid">
+      <article class="guide-card">
+        <span class="chip">Telefono</span>
+        <h3>Telefono perso o rubato: cosa fare subito</h3>
+        <p>I primi minuti contano: localizzare, bloccare, proteggere gli account e mettere al sicuro SIM e dati, nell'ordine giusto.</p>
+        <a class="card-link" href="telefono-perso-rubato-cosa-fare.html">Leggi la guida &rarr;</a>
+      </article>
+      <article class="guide-card">
+        <span class="chip">Servizi pubblici</span>
+        <h3>App IO e pagoPA: pagare la PA dal telefono</h3>
+        <p>Avvisi, bollette e pagamenti verso la pubblica amministrazione in un'unica app: come iniziare e come riconoscere gli avvisi veri.</p>
+        <a class="card-link" href="app-io-pagopa-servizi-pubblici.html">Leggi la guida &rarr;</a>
+      </article>
+      <article class="guide-card">
+        <span class="chip">Sicurezza</span>
+        <h3>Wi-Fi pubblico: navigare senza rischi</h3>
+        <p>Reti di hotel, bar e aeroporti: cosa evitare, cosa controllare e come la VPN può proteggere i tuoi dati.</p>
+        <a class="card-link" href="wifi-pubblico-sicurezza-vpn.html">Leggi la guida &rarr;</a>
+      </article>
+    </div>
+    <p style="text-align:center;margin-top:26px"><a class="btn btn-viola" href="guide.html">Tutte le guide e soluzioni</a></p>
   </div>
 </section>
 
-<section id="contatti" class="section section-alt">
+<section id="contatti" class="section">
   <div class="container">
-    <h2>Contatti</h2>
-    <p class="section-lead">Scrivimi per un preventivo gratuito e senza impegno: la prima cosa da fare è raccontarmi la tua attività.</p>
-    <p class="contact-mail">Email: <a href="mailto:contatti@vetrina2027.it">contatti@vetrina2027.it</a></p>
+    <h2>Parliamone</h2>
+    <p class="section-lead">Il preventivo è gratuito e senza impegno: scrivimi come preferisci, rispondo io personalmente.</p>
+    <div class="contact-buttons">
+      <a class="btn btn-primary" href="mailto:contatti@vetrina2027.it">Scrivimi via email</a>
+      <a class="btn btn-whatsapp" href="https://wa.me/393791607767?text=Buongiorno%2C%20vorrei%20informazioni%20sui%20vostri%20servizi" target="_blank" rel="noopener">Scrivimi su WhatsApp</a>
+    </div>
     <div class="social-links">
       <a class="btn btn-social" href="https://www.facebook.com/profile.php?id=61597516328888" target="_blank" rel="noopener">Pagina Facebook</a>
       <a class="btn btn-social" href="https://www.instagram.com/sitiweb.socialmanager" target="_blank" rel="noopener">Instagram</a>
@@ -185,14 +244,38 @@
   </div>
 </section>
 
+<section class="cf-sezione">
+  <div class="cf-box">
+    <h2>Richiedi un preventivo gratuito</h2>
+    <p class="cf-lead">Raccontami cosa vuoi realizzare: la richiesta arriva dritta nella mia casella email e ti ricontatto io, senza impegno.</p>
+    <form class="cf-form" action="https://formsubmit.co/gianlucabisesi01@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Nuova richiesta dal sito vetrina2027.it">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://www.vetrina2027.it/grazie.html">
+      <input type="text" name="_honey" style="display:none">
+      <div class="cf-grid">
+        <div class="cf-campo"><label for="cf-nome">Nome *</label><input type="text" id="cf-nome" name="Nome" required autocomplete="given-name"></div>
+        <div class="cf-campo"><label for="cf-cognome">Cognome *</label><input type="text" id="cf-cognome" name="Cognome" required autocomplete="family-name"></div>
+        <div class="cf-campo"><label for="cf-email">Email *</label><input type="email" id="cf-email" name="Email" required autocomplete="email"></div>
+        <div class="cf-campo"><label for="cf-cell">Cellulare</label><input type="tel" id="cf-cell" name="Cellulare" autocomplete="tel"></div>
+      </div>
+      <div class="cf-campo"><label for="cf-msg">Cosa vuoi realizzare?</label><textarea id="cf-msg" name="Cosa_vuole_realizzare" placeholder="Esempio: un sito per la mia attività, la gestione della pagina Facebook, un negozio online..."></textarea></div>
+      <div class="cf-consenso">
+        <input type="checkbox" id="cf-cons" name="Autorizzazione_email" value="Sì, autorizzo" required>
+        <label for="cf-cons">Autorizzo Gianluca Bisesi a ricontattarmi e a inviarmi email informative e promozionali sui suoi servizi. Ho letto l'<a href="privacy.html">informativa privacy</a>. *</label>
+      </div>
+      <button type="submit" class="cf-btn">Invia la richiesta</button>
+    </form>
+  </div>
+</section>
+
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p><strong>Siti Web &amp; Social Media Manager</strong> — Gianluca Bisesi, Termini Imerese (PA), servizi online in tutta Italia.</p>
-    <p>Email: <a href="mailto:contatti@vetrina2027.it">contatti@vetrina2027.it</a> · <a href="privacy.html">Privacy e cookie</a></p>
+    <p><strong>Vetrina2027</strong> — Guide e soluzioni digitali di Gianluca Bisesi, Termini Imerese (PA), servizi online in tutta Italia.</p>
+    <p><a href="privacy.html">Privacy e cookie</a></p>
+    <p class="footer-buttons"><a class="footer-btn-mail" href="mailto:contatti@vetrina2027.it">Scrivimi via email</a> <a class="footer-btn-wa" href="https://wa.me/393791607767?text=Buongiorno%2C%20vorrei%20informazioni%20sui%20vostri%20servizi" target="_blank" rel="noopener">Contattami su WhatsApp</a></p>
   </div>
 </footer>
-
-<script type="module" src="auth.js"></script>
 
 <!-- RETE VETRINA -->
 <div style="background:#111111;color:#eeeeee;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
@@ -201,9 +284,10 @@
 <a href="https://vetrinaauto.space/" style="color:#ffb400">Vetrina Auto</a> &middot;
 <a href="https://vetrinaterminiimerese.fun/" style="color:#ffb400">Vetrina Termini Imerese</a> &middot;
 <a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb400">Gianluca Bisesi Social Media Manager</a> &middot;
-<a href="https://sitoa99.it/" style="color:#ffb400">Sito a 99€</a> &middot;
+<a href="https://sitoa99.it/" style="color:#ffb400">Sito a 99&euro;</a> &middot;
 <a href="https://www.vetrina2027.it/" style="color:#ffb400">Siti Web &amp; Social Media Manager</a>
 </div>
+<script type="module" src="auth.js"></script>
 <script data-goatcounter="https://vetrina2027.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script>
 if ("serviceWorker" in navigator) {

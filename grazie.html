@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grazie per la tua richiesta | Vetrina2027</title>
+<meta name="description" content="Grazie: la tua richiesta è stata ricevuta. Vetrina2027 di Gianluca Bisesi ti ricontatta al più presto.">
+<link rel="stylesheet" href="style.css">
+<script src="firebase-config.js"></script>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#3b2a6d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Grazie per la tua richiesta | Vetrina2027">
+<meta property="og:description" content="Grazie: la tua richiesta è stata ricevuta. Vetrina2027 di Gianluca Bisesi ti ricontatta al più presto.">
+<meta property="og:url" content="https://www.vetrina2027.it/grazie.html">
+<meta property="og:image" content="https://www.vetrina2027.it/logo.webp">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand brand-link" href="index.html">
+      <span class="logo-text">Vetrina<span class="logo-year">2027</span></span>
+      <span class="brand-sub">Guide e soluzioni digitali — di Gianluca Bisesi</span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html#servizi">Servizi</a>
+      <a href="index.html#offerte">Offerte</a>
+      <div class="nav-dropdown">
+        <a href="#" class="dropdown-toggle">Le nostre chicche &#9662;</a>
+        <div class="dropdown-panel">
+          <a href="sito-vetrina.html">Sito vetrina</a>
+          <a href="gestione-social.html">Gestione pagine social</a>
+          <a href="e-commerce.html">Negozio online (e-commerce)</a>
+          <a href="app-vetrina.html">App Vetrina</a>
+          <a href="app-su-misura.html">App su Misura</a>
+        </div>
+      </div>
+      <a href="guide.html">Guide e soluzioni</a>
+      <a href="le-mie-app.html">Le mie app gratuite</a>
+      <a href="index.html#contatti">Contatti</a>
+      <a href="account.html" id="auth-link">Accedi</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero hero-piccolo">
+  <div class="container">
+    <h1>Grazie! Richiesta ricevuta.</h1>
+    <p class="hero-lead">Il tuo messaggio è arrivato nella mia casella email. Ti ricontatto al più presto, di norma entro un giorno lavorativo.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container" style="text-align:center;max-width:720px">
+    <p style="margin-bottom:22px">Nel frattempo, se hai fretta, puoi raggiungermi anche su WhatsApp; oppure dai un'occhiata alle guide gratuite.</p>
+    <p><a class="btn btn-primary" href="index.html">Torna alla pagina principale</a> <a class="btn btn-whatsapp" href="https://wa.me/393791607767?text=Buongiorno%2C%20ho%20appena%20inviato%20una%20richiesta%20dal%20sito" target="_blank" rel="noopener">Scrivimi anche su WhatsApp</a></p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><strong>Vetrina2027</strong> — Guide e soluzioni digitali di Gianluca Bisesi, Termini Imerese (PA), servizi online in tutta Italia.</p>
+    <p><a href="privacy.html">Privacy e cookie</a></p>
+    <p class="footer-buttons"><a class="footer-btn-mail" href="mailto:contatti@vetrina2027.it">Scrivimi via email</a> <a class="footer-btn-wa" href="https://wa.me/393791607767?text=Buongiorno%2C%20vorrei%20informazioni%20sui%20vostri%20servizi" target="_blank" rel="noopener">Contattami su WhatsApp</a></p>
+  </div>
+</footer>
+
+<!-- RETE VETRINA -->
+<div style="background:#111111;color:#eeeeee;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
+<strong>La nostra rete</strong><br>
+<a href="https://vetrinaoccasioni.site/" style="color:#ffb400">Vetrina Occasioni</a> &middot;
+<a href="https://vetrinaauto.space/" style="color:#ffb400">Vetrina Auto</a> &middot;
+<a href="https://vetrinaterminiimerese.fun/" style="color:#ffb400">Vetrina Termini Imerese</a> &middot;
+<a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb400">Gianluca Bisesi Social Media Manager</a> &middot;
+<a href="https://sitoa99.it/" style="color:#ffb400">Sito a 99&euro;</a> &middot;
+<a href="https://www.vetrina2027.it/" style="color:#ffb400">Siti Web &amp; Social Media Manager</a>
+</div>
+<script type="module" src="auth.js"></script>
+<script data-goatcounter="https://vetrina2027.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").catch(function () {});
+  });
+}
+</script>
+</body>
+</html>
