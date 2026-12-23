@@ -203,7 +203,7 @@ img{max-width:100%}
 .app-card h3{color:#fff;font-size:1.3rem}
 .app-card p{color:#ddd6f5;margin:12px 0 20px}
 .apps-more{text-align:center;margin-top:26px}
-.apps-more a{color:var(--lime);font-weight:700}
+.apps-more a{color:var(--lime);font-weight:700}.apps-more a.btn-app{color:var(--viola-dark)}
 
 /* Chicche (pagine servizio) */
 .chicca-cols{display:grid;grid-template-columns:1fr 1fr;gap:20px}
