@@ -171,8 +171,9 @@ img{max-width:100%}
 .promo-banner p{margin-bottom:16px}
 
 /* Steps */
-.steps{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:30px;padding:0}
 .steps li{
+  min-width:0;
   background:#fff;border:1px solid var(--border);border-radius:var(--radius);
   padding:22px;text-align:center;box-shadow:var(--shadow);
 }
@@ -306,7 +307,6 @@ img{max-width:100%}
 @media (max-width:900px){
   .highlights-grid,.services-grid,.offers-grid,.guide-grid{grid-template-columns:1fr}
   .chicca-cols,.apps-grid{grid-template-columns:1fr}
-  .steps{grid-template-columns:repeat(2,1fr)}
   .hero h1{font-size:1.95rem}
   .header-inner{justify-content:center;text-align:center}
   .brand{align-items:center}
@@ -475,3 +475,18 @@ div[style*="background:#122019"][style*="font-family:Arial,sans-serif"]{display:
 .evx-vs-tag{display:inline-block;font-weight:800;font-size:.74rem;letter-spacing:.6px;padding:6px 12px;border-radius:999px;background:#5b6b7c;color:#fff;margin-bottom:14px;}
 .evx-vs-tag.gold{background:var(--evx-gold);color:var(--evx-navy);box-shadow:0 6px 16px rgba(245,166,35,.45);}
 @media (prefers-reduced-motion: reduce){.evx-vs-card.evx-vs-good .evx-video-frame{animation:none !important;}}
+
+/* === Correzioni vetrina2027 02/01/2027: medaglione GB + tendina APP === */
+.brand,.brand-link{position:relative}
+.brand-medaglione{position:absolute;right:-8px;bottom:-8px;width:38px;height:38px;border-radius:50%;object-fit:cover;border:2px solid var(--lime);background:#fff;box-shadow:0 4px 12px rgba(59,42,109,.35);z-index:3}
+@media (max-width:640px){.brand-medaglione{width:30px;height:30px;right:-4px;bottom:-6px}}
+/* ===== Pannello APP (allineamento menu col sito principale, 01/01/2027) ===== */
+.dropdown-panel-app{background:linear-gradient(160deg,#2a1e4f,#3b2a6d);border:1px solid var(--lime);border-radius:14px;box-shadow:0 16px 40px rgba(59,42,109,.45);min-width:320px;max-height:70vh;overflow-y:auto}
+.dropdown-panel-app a{display:flex;align-items:center;gap:10px;color:#fff !important;border-radius:9px;padding:8px 10px;font-weight:600}
+.dropdown-panel-app a:hover{background:rgba(198,217,46,.25);color:#fff !important}
+.dropdown-panel-app .app-ico{width:28px;height:28px;border-radius:8px;object-fit:cover;flex:0 0 auto;background:#241a45}
+.dropdown-panel-app .app-ico-testo{display:inline-flex;align-items:center;justify-content:center;font-size:.72rem;font-weight:800;color:var(--viola-dark);background:var(--lime)}
+
+/* ===== PASSI: 4 in riga fino a tablet piccolo (correzione 02/01/2027) ===== */
+@media (max-width:760px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.steps{grid-template-columns:1fr}}
